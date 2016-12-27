@@ -1,0 +1,2 @@
+A audio player that helps language learning by allowing repeating the last sentence marked simply by pauses to start with. More advanced features are to be added later on.
+It's currently an app targeting Windows Phone 8.1.
